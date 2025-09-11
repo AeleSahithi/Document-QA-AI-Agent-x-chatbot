@@ -244,8 +244,8 @@ Important: If you processed PDFs previously from CLI, the Streamlit app can stil
 
 From Streamlit UI or CLI (chat_rag.py), include queries with find paper or arxiv. This uses arxiv Python package (no LLM credits used).
 
-Example:
 
+Search Example :
 find paper on quantum error correction by John Preskill
 
 
