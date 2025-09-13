@@ -7,9 +7,9 @@ from rag_agent import rag_answer
 
 DATA_DIR = "Data/processed"
 
-# -------------------------------
+
 # Streamlit UI
-# -------------------------------
+
 st.set_page_config(page_title="PDF RAG App", page_icon="📚", layout="wide")
 st.title(" Research PDF RAG Assistant")
 
