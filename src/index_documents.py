@@ -14,9 +14,9 @@ from sentence_transformers import SentenceTransformer
 from config import CHROMA_DB_DIR
 from chromadb.api.types import EmbeddingFunction
 
-# -------------------------------
+
 # Setup Local Embeddings (correct Chroma interface)
-# -------------------------------
+
 class LocalEmbeddingFunction(EmbeddingFunction):
     def __init__(self, model_name="all-MiniLM-L6-v2"):
         self.model = SentenceTransformer(model_name)
